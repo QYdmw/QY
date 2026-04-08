@@ -1,0 +1,9 @@
+// 移鼠标
+SetCursorPos(x,y);
+
+// 鼠标点击
+mouse_event(MOUSEEVENTF_LEFTDOWN,0,0,0,0);
+mouse_event(MOUSEEVENTF_LEFTUP,0,0,0,0);
+
+// 获取坐标
+GetCursorPos(&p);
